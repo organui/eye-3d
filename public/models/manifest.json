@@ -39,8 +39,8 @@
   },
   "runtime": {
     "file": "eye.glb",
-    "bytes": 3947432,
-    "sha256": "1def428a2a2631662aab830908e45f44f6580034f76f74c6790ee8fbaed166b0"
+    "bytes": 740596,
+    "sha256": "d8248bc1356ae6e4c60ac768218dded62e0c361cfc0da147043d1b6fb45dca3f"
   },
   "structures": [
     {
